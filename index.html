@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RUDY</title>
+<meta name="claude:search" content="RUDY is a project swap page: rebuild an old project, show it to Rudy, and get something of his. Hand-drawn look with a waving dinosaur.">
+<style>
+:root{--paper:#fff;--ink:#111;--mark:#ffe14d;--leaf:#1f7a4d;--soft:#f2f2ee;--warn:#b3261e;color-scheme:light}
+/* layout: waving Rudy hero, then shelf, form, wall in one column */
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif}
+h1,h2,h3{font-family:"Gochi Hand",cursive;font-weight:400;line-height:1;margin:0;text-wrap:balance}
+main{max-width:920px;margin:0 auto;padding:0 18px}
+section{padding:44px 0;border-top:3px solid var(--ink)} h2{font-size:40px;margin-bottom:18px}
+.box{border:3px solid var(--ink);border-radius:255px 15px 225px 15px/15px 225px 15px 255px;padding:18px 20px;background:var(--paper)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gochi+Hand&display=swap" rel="stylesheet">
+</head><body><main>
+<style>
+header{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:center;padding:28px 0 36px}
+h1{font-size:clamp(96px,22vw,200px)} header p{font-size:21px;max-width:26ch}
+header img{width:100%;max-width:340px;justify-self:center;transform-origin:50% 90%;animation:hi .7s ease-in-out 3 alternate}
+@keyframes hi{to{transform:rotate(5deg)}}
+ol{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:0;margin:0 0 36px;list-style-position:inside;font-weight:700}
+@media(max-width:620px){header{grid-template-columns:1fr}header img{max-width:220px}ol{grid-template-columns:1fr}}
+</style>
+<header><div><h1>RUDY</h1><p>Replace an old project with a new one. Get something that belongs to Rudy.</p></div>
+<img src="rudy.png" alt="Rudy, a hand-drawn long-necked dinosaur, waving"></header>
+<ol><li class="box">Pick an old project and build its replacement.</li><li class="box">Show it to Rudy.</li><li class="box">Rudy approves it, and you get something of his.</li></ol>
+
+</main>
+</body></html>
